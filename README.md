@@ -20,6 +20,12 @@ Read the [model and proof](science/result.md) or follow the [30 learning milesto
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## A single rotation test after counting
+
+At half emission the limiting single-test advantage over all separable probes starts above efficiency 0.89546731. A joint readout resolves an azimuth that the count alone discards.
+
+[Derivation](science/count-threshold.md) · [Dicke-Rotation-Detection](https://github.com/GoGoKo699/Dicke-Rotation-Detection)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

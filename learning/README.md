@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Compute the limiting yield of a band of individually retained records.
 
+**Application.** Convert the conditional Dicke histogram into a trace-norm approximation at the moving count center. [Check the argument](../science/count-threshold.md).
+
 [Return to the result](../README.md)
+
+## A single rotation test after counting
+
+Read G. Tóth and I. Apellaniz, [*Quantum metrology from a quantum information science perspective*](https://arxiv.org/pdf/1405.4878), v4, §§2.3 and 4.2. Convert the conditional Dicke histogram into a trace-norm approximation at the moving count center. Then follow the [joint argument](../science/count-threshold.md).
