@@ -1,0 +1,10 @@
+# When a photon count leaves the atoms entangled
+
+> In the collective burst window the conditional state stays a positive trace distance from full separability exactly for efficiency above 1/(2−x), with x the inferred interior emission fraction.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How narrow can a separable count distribution be?
+- [Learning route](learning/README.md) — Which information survives inefficient counting?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
