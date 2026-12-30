@@ -10,7 +10,7 @@ The [scientific account](../science/result.md) explains which results enter the 
 
 - [symmetric tensor norm theorem](https://arxiv.org/abs/0905.4822)
 - [Malz, Trivedi and Cirac](https://arxiv.org/abs/2202.05197)
-- [Bassler and collaborators](https://arxiv.org/abs/2504.13646)
+- [Nico S. Bassler](https://arxiv.org/abs/2504.13646)
 - [Gulati, Nechita and Pellegrini](https://arxiv.org/abs/2602.15800)
 - [Collective Photon Fidelity](https://github.com/GoGoKo699/Collective-Photon-Fidelity/blob/9d2856f420c258f19fbf933a1c79d5e766c4fbac/science/native_emission.md)
 
